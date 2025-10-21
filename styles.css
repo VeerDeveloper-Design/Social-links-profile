@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+/* Universal */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-decoration: none;
+}
+
+main {
+    width: 100%;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Root */
+:root {
+    --green: hsl(75, 94%, 57%);
+    --white: hsl(0, 0%, 100%);
+    --grey-700: hsl(0, 0%, 20%);
+    --grey-800: hsl(0, 0%, 12%);
+    --grey-900: hsl(0, 0%, 8%);
+}
+
+/* Body */
+body {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 400;
+    background-color: var(--grey-900);
+    color: var(--white);
+}
+
+/* Wrapper */
+.page-wrapper {
+    padding-inline: 20px;
+}
+
+/* Card */
+.profile-card {
+    background-color: var(--grey-800);
+    padding: 25px;
+    border-radius: 15px;
+    width: 100%;
+    text-align: center;
+    max-width: 400px;
+}
+
+.avatar-img-wrapper {
+    width: 90px;
+    border-radius: 50%;
+    overflow: hidden;
+    display: inline-block;
+    margin-bottom: 30px;
+}
+
+.name {
+    font-weight: 700;
+    margin-bottom: 5px;
+    font-size: 1.5rem;
+}
+
+.location {
+    color: var(--green);
+    font-weight: 600;
+    margin-bottom: 25px;
+    display: block;
+}
+
+.quote {
+    margin-bottom: 20px;
+}
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.social-btn {
+    background-color: var(--grey-700);
+    padding: 15px;
+    cursor: pointer;
+    transition: .3s ease all;
+    border-radius: 5px;
+}
+
+.social-btn:hover {
+    background-color: var(--green);
+}
+
+.social-btn a {
+    color: var(--white);
+    font-weight: 600;
+    color: var(--white);
+}
+
+.social-btn:hover a {
+    color: var(--grey-900);
+}
+
+/* Desktop */
+@media screen and (min-width: 768px) {
+    .profile-card {
+        padding: 35px;
+    }
+    .name {
+        font-size: 1.7rem;
+    }
+}
+
+/* Attributions */
+.attribution { 
+    font-size: 11px; 
+    text-align: center; 
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background-color: rgba(255, 255, 255, .1);
+    backdrop-filter: blur(10px);
+    padding: 5px;
+}
+.attribution a { 
+    color: var(--white);
+    text-decoration: underline;
+}
